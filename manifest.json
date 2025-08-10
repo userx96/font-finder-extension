@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "userx96 font finder",
+  "version": "1.0",
+  "description": "Yazıların fontunu bulmayı kolaylaştırır.",
+  "permissions": [
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["tooltip.css"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+    }
+  },
+  "icons": {
+  }
+}
